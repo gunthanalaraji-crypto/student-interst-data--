@@ -1,0 +1,51 @@
+Student_ID,Gender,Study_Interest_Score,Cultural_Activity,Primary_Hobby,Weekly_Hobby_Hours
+1,Girl,88,Classical Dance,Reading,12
+2,Boy,72,School Band,Gaming,20
+3,Girl,95,Theater/Drama,Painting,8
+4,Boy,68,Debate Club,Robotics,15
+5,Girl,82,Choir,Photography,6
+6,Boy,75,Art Workshop,Skateboarding,10
+7,Girl,91,Traditional Crafts,Writing,9
+8,Boy,64,Music Production,Gaming,25
+9,Girl,89,Theater/Drama,Gardening,5
+10,Boy,77,School Band,Coding,14
+11,Girl,94,Classical Dance,Reading,11
+12,Boy,70,Debate Club,Football,18
+13,Girl,85,Art Workshop,Sculpting,7
+14,Boy,66,Music Production,Gaming,22
+15,Girl,92,Choir,Yoga,10
+16,Boy,79,Theater/Drama,DIY Projects,12
+17,Girl,87,Traditional Crafts,Journaling,5
+18,Boy,71,School Band,Cycling,15
+19,Girl,90,Classical Dance,Baking,8
+20,Boy,65,Art Workshop,Gaming,30
+21,Girl,96,Theater/Drama,Reading,14
+22,Boy,74,Debate Club,Robotics,16
+23,Girl,83,Choir,Painting,9
+24,Boy,69,Music Production,Skateboarding,11
+25,Girl,88,Art Workshop,Photography,7
+26,Boy,73,School Band,Coding,13
+27,Girl,93,Traditional Crafts,Writing,10
+28,Boy,67,Theater/Drama,Gaming,24
+29,Girl,91,Classical Dance,Gardening,6
+30,Boy,76,Debate Club,Football,19
+31,Girl,84,Choir,Sculpting,8
+32,Boy,70,Music Production,Gaming,21
+33,Girl,95,Art Workshop,Yoga,12
+34,Boy,78,School Band,DIY Projects,10
+35,Girl,86,Theater/Drama,Journaling,4
+36,Boy,72,Traditional Crafts,Cycling,14
+37,Girl,89,Classical Dance,Baking,9
+38,Boy,63,Debate Club,Gaming,28
+39,Girl,97,Choir,Reading,15
+40,Boy,75,Art Workshop,Robotics,17
+41,Girl,82,Theater/Drama,Painting,10
+42,Boy,68,Music Production,Skateboarding,12
+43,Girl,90,Traditional Crafts,Photography,8
+44,Boy,74,School Band,Coding,15
+45,Girl,94,Classical Dance,Writing,11
+46,Boy,69,Debate Club,Gaming,26
+47,Girl,88,Art Workshop,Gardening,7
+48,Boy,77,Choir,Football,20
+49,Girl,92,Theater/Drama,Sculpting,9
+50,Boy,71,Music Production,DIY Projects,10
